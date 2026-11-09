@@ -87,7 +87,7 @@ endmodule
 <img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/0915a2a0-19ea-4463-8338-5273b4ca5097" />
 
 ## Output Timing Waveform:
-<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/716aecc7-7729-412e-8f5d-c21b5027bf7f" />
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/5dce1d9e-d0ee-404d-9991-fbd2d83c1ca2" />
 
 ## Result:
 
