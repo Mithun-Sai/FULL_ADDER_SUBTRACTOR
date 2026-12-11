@@ -62,7 +62,7 @@ Program to design a half subtractor and full subtractor circuit and verify its t
 Developed by: Mithun Sai P
 RegisterNumber: 212225100026
 
-```
+```verilog
 module exp4(a, b, cin, sum, carry,
             x, y, bin, diff, borrow);
 
